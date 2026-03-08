@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wegh Store - Mobil Hile Market</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 0;
+        }
+        
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .telegram-btn {
+            display: inline-block;
+            background: #0088cc;
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.2em;
+            font-weight: bold;
+            margin: 20px 0;
+            transition: transform 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        
+        .telegram-btn:hover {
+            transform: scale(1.05);
+            background: #0077b5;
+        }
+        
+        .categories {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+        
+        .category-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            width: 250px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: all 0.3s;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255,255,255,0.2);
+        }
+        
+        .category-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+        
+        .product-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 20px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .product-name {
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: gold;
+        }
+        
+        .price-list {
+            list-style: none;
+            margin: 15px 0;
+        }
+        
+        .price-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .price {
+            color: gold;
+            font-weight: bold;
+        }
+        
+        .features {
+            background: rgba(0,0,0,0.3);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 40px 0;
+        }
+        
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .feature-icon {
+            font-size: 1.5em;
+        }
+        
+        .contact {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(0,0,0,0.2);
+            border-radius: 15px;
+            margin: 40px 0;
+        }
+        
+        .seller-info {
+            font-size: 1.2em;
+            background: rgba(255,215,0,0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .payment-info {
+            background: rgba(255,255,255,0.05);
+            padding: 20px;
+            border-radius: 10px;
+            font-family: monospace;
+            margin: 10px 0;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 0 20px;
+            opacity: 0.7;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2em; }
+            .category-card { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 WEGH STORE</h1>
+            <p class="subtitle">Premium Mobil Hile Market | 7/24 Otomatik Teslimat</p>
+            
+            <a href="https://t.me/weghstore_bot" class="telegram-btn" target="_blank">
+                🤖 TELEGRAM BOTUNA GİT
+            </a>
+            
+            <div class="seller-info">
+                <p>👤 Satıcı: Wegh Owner | 📞 @WeghOwner</p>
+                <p>✅ 100% Müşteri Memnuniyeti | ⚡ Anında Teslimat</p>
+            </div>
+        </header>
+        
+        <div class="categories">
+            <div class="category-card">
+                <div class="category-icon">🤖</div>
+                <h3>Android Hileler</h3>
+                <p>13+ Premium Hile</p>
+                <p>Günlük/Haftalık/Aylık</p>
+            </div>
+            
+            <div class="category-card">
+                <div class="category-icon">🍎</div>
+                <h3>iOS Hileler</h3>
+                <p>6+ Premium Hile</p>
+                <p>Günlük/Haftalık/Aylık</p>
+            </div>
+            
+            <div class="category-card">
+                <div class="category-icon">🎟️</div>
+                <h3>Kupon Sistemi</h3>
+                <p>Tek Kullanımlık</p>
+                <p>%20 İndirim Fırsatı</p>
+            </div>
+        </div>
+        
+        <h2 style="text-align: center; margin: 40px 0 20px;">🔥 POPÜLER HİLELER</h2>
+        
+        <div class="product-grid">
+            <!-- Android Hileler -->
+            <div class="product-card">
+                <div class="product-name">🎮 VOİD X (Android)</div>
+                <ul class="price-list">
+                    <li>1 Günlük: <span class="price">180₺</span></li>
+                    <li>1 Haftalık: <span class="price">850₺</span></li>
+                    <li>1 Aylık: <span class="price">1200₺</span></li>
+                </ul>
+                <p style="color: gold;">⭐ En çok tercih edilen</p>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-name">🎮 KİNG ANDROİD</div>
+                <ul class="price-list">
+                    <li>1 Günlük: <span class="price">220₺</span></li>
+                    <li>1 Haftalık: <span class="price">850₺</span></li>
+                    <li>1 Aylık: <span class="price">1500₺</span></li>
+                </ul>
+                <p style="color: gold;">👑 VIP Hile</p>
+            </div>
+            
+            <!-- iOS Hileler -->
+            <div class="product-card">
+                <div class="product-name">📱 İOS STAR</div>
+                <ul class="price-list">
+                    <li>1 Günlük: <span class="price">180₺</span></li>
+                    <li>1 Haftalık: <span class="price">850₺</span></li>
+                    <li>1 Aylık: <span class="price">1300₺</span></li>
+                </ul>
+                <p style="color: gold;">⭐ iOS'te en çok satan</p>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-name">📱 OASİS İOS</div>
+                <ul class="price-list">
+                    <li>1 Günlük: <span class="price">280₺</span></li>
+                    <li>1 Haftalık: <span class="price">1100₺</span></li>
+                    <li>1 Aylık: <span class="price">1700₺</span></li>
+                </ul>
+                <p style="color: gold;">👑 Premium iOS</p>
+            </div>
+        </div>
+        
+        <div class="features">
+            <h2 style="text-align: center; margin-bottom: 30px;">🎯 NEDEN BİZ?</h2>
+            
+            <div class="feature-item">
+                <span class="feature-icon">⚡</span>
+                <span><b>Anında Teslimat:</b> Onaydan sonra kod anında gelir</span>
+            </div>
+            
+            <div class="feature-item">
+                <span class="feature-icon">🛡️</span>
+                <span><b>Güvenli Ödeme:</b> IBAN havale/EFT veya Shopier kredi kartı</span>
+            </div>
+            
+            <div class="feature-item">
+                <span class="feature-icon">🎟️</span>
+                <span><b>Tek Kullanımlık Kuponlar:</b> Her kupon sadece 1 kişiye özel</span>
+            </div>
+            
+            <div class="feature-item">
+                <span class="feature-icon">📦</span>
+                <span><b>Stok Takibi:</b> Tüm ürünlerde gerçek zamanlı stok</span>
+            </div>
+            
+            <div class="feature-item">
+                <span class="feature-icon">💬</span>
+                <span><b>7/24 Destek:</b> Telegram üzerinden anında yardım</span>
+            </div>
+        </div>
+        
+        <div class="contact">
+            <h2>📞 İLETİŞİM</h2>
+            <p style="font-size: 1.3em; margin: 20px 0;">👤 Satıcı: Wegh Owner</p>
+            <p style="font-size: 1.3em; margin: 20px 0;">🔗 Telegram: <b>@WeghOwner</b></p>
+            
+            <div class="payment-info">
+                <p>🏦 ZİRAAT BANKASI</p>
+                <p style="font-size: 1.2em;">IBAN: <b>TR12 3456 7890 1234 5678 9012</b></p>
+                <p>AD SOYAD</p>
+            </div>
+            
+            <p>💳 Shopier ile kredi kartı ödemesi için Telegram botunu kullan</p>
+        </div>
+        
+        <footer>
+            <p>© 2024 Wegh Store - Tüm hakları saklıdır.</p>
+            <p>Telegram: @weghstore_bot | Satıcı: @WeghOwner</p>
+            <p style="margin-top: 20px; font-size: 0.8em;">⚡ Otomatik Teslimat | ✅ 7/24 Hizmet | 🎟️ Kupon Sistemi Aktif</p>
+        </footer>
+    </div>
+</body>
+</html>
